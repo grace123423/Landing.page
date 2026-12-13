@@ -1,0 +1,319 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff0f6">
+
+    <title>Sheen Grace Galano | Fairy Pink Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FAIRY BACKGROUND EFFECT -->
+    <div class="sparkle-background" aria-hidden="true">
+        <span>✧</span>
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">SHEEN<span>✧</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME / HERO CAROUSEL -->
+        <section class="image-carrousel" id="home">
+
+            <div class="image-carrousel-slides">
+                <div class="image-carrousel-slide active"
+                    style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600')"></div>
+
+                <div class="image-carrousel-slide"
+                    style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600')"></div>
+
+                <div class="image-carrousel-slide"
+                    style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600')"></div>
+            </div>
+
+            <div class="image-carrousel-overlay"></div>
+
+            <div class="fairy-decoration fairy-one">✧</div>
+            <div class="fairy-decoration fairy-two">♡</div>
+            <div class="fairy-decoration fairy-three">✦</div>
+
+            <div class="image-carrousel-content reveal">
+                <p class="welcome-text">✧ Hello, Welcome to My Little World ✧</p>
+
+                <h1>SHEEN GRACE GALANO</h1>
+
+                <h2>Future <span>Software Developer</span></h2>
+
+                <p class="hero-description">
+                    I am a Computer Science student who loves
+                    learning about technology and programming.
+                    I enjoy creating websites, exploring new
+                    coding skills, and developing applications.
+                    My dream is to become a Software Developer
+                    and create useful software in the future.
+                </p>
+
+                <div class="image-carrousel-buttons">
+                    <a href="#projects" class="btn">Explore My Projects ✧</a>
+                    <a href="#contact" class="btn outline">Contact Me ♡</a>
+                </div>
+            </div>
+
+            <div class="image-carrousel-image reveal">
+                <!-- Replace picture.jpg with your own photo -->
+                <div class="profile-glow">
+                    <img src="picture.jpg" alt="Sheen Grace Galano">
+                </div>
+                <span class="profile-sparkle">✧</span>
+            </div>
+
+            <button class="image-carrousel-prev"
+                id="previousImage" aria-label="Previous slide">❮</button>
+
+            <button class="image-carrousel-next"
+                id="nextImage" aria-label="Next slide">❯</button>
+
+            <div class="image-carrousel-dots">
+                <button class="image-carrousel-dot active"
+                    data-slide="0" aria-label="Slide 1"></button>
+                <button class="image-carrousel-dot"
+                    data-slide="1" aria-label="Slide 2"></button>
+                <button class="image-carrousel-dot"
+                    data-slide="2" aria-label="Slide 3"></button>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section about reveal" id="about">
+            <div class="section-heading">
+                <span class="mini-heading">♡ A LITTLE ABOUT ME ♡</span>
+                <h2 class="section-title">Welcome to My World</h2>
+                <div class="title-decoration">──── ✧ ────</div>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    I am an aspiring Software Developer and
+                    Computer Science student passionate about
+                    technology, creativity, and continuous learning.
+                    I love exploring programming languages,
+                    designing websites, and turning ideas into
+                    meaningful digital experiences.
+                </p>
+                <p>
+                    Every project is an opportunity for me to grow,
+                    improve my skills, and get closer to my dream
+                    of becoming a professional Software Developer.
+                </p>
+                <span class="about-heart">♡ Keep dreaming, keep coding! ♡</span>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section skills" id="skills">
+
+            <div class="section-heading reveal">
+                <span class="mini-heading">✧ MY LEARNING JOURNEY ✧</span>
+                <h2 class="section-title">My Skills</h2>
+                <div class="title-decoration">──── ♡ ────</div>
+
+                <p class="description">
+                    These are the programming and web development
+                    skills I am currently learning and improving
+                    as a Computer Science student.
+                </p>
+            </div>
+
+            <div class="skills-container">
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🌐</div>
+                    <h3>HTML</h3>
+                    <p>Creating and structuring beautiful web pages.</p>
+
+                    <div class="skill-progress">
+                        <div class="skill-progress-info">
+                            <span>Proficiency</span>
+                            <span class="percentage" data-target="90">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="90"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">🎨</div>
+                    <h3>CSS</h3>
+                    <p>Designing layouts, colors, and user interfaces.</p>
+
+                    <div class="skill-progress">
+                        <div class="skill-progress-info">
+                            <span>Proficiency</span>
+                            <span class="percentage" data-target="85">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">⚡</div>
+                    <h3>JavaScript</h3>
+                    <p>Learning programming and interactive features.</p>
+
+                    <div class="skill-progress">
+                        <div class="skill-progress-info">
+                            <span>Proficiency</span>
+                            <span class="percentage" data-target="70">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" data-width="70"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <p class="skills-note">✧ Always learning, always growing! ✧</p>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects" id="projects">
+
+            <div class="section-heading reveal">
+                <span class="mini-heading">♡ MY CREATIVE WORK ♡</span>
+                <h2 class="section-title">My Projects</h2>
+                <div class="title-decoration">──── ✧ ────</div>
+
+                <p class="description">
+                    These projects represent my learning journey
+                    and passion for software development.
+                </p>
+            </div>
+
+            <div class="projects-container">
+
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200"
+                            alt="Personal portfolio website">
+                        <span class="project-number">01</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">WEB DEVELOPMENT</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>
+                            A personal website developed to showcase
+                            my background, technical skills, interests,
+                            and journey as an aspiring Software Developer.
+                        </p>
+                        <span class="project-tech">HTML • CSS • JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200"
+                            alt="Programming project">
+                        <span class="project-number">02</span>
+
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1200"
+                            alt="Database management project">
+                        <span class="project-number">03</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">DATABASE</span>
+                        <h3>Database Management System</h3>
+                        <p>
+                            A sample software project focused on
+                            organizing, storing, and retrieving
+                            information using database concepts.
+                        </p>
+                        <span class="project-tech">SQL • Database • Software Development</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact" id="contact">
+
+            <div class="section-heading reveal">
+                <span class="mini-heading">✧ LET'S CONNECT ✧</span>
+                <h2 class="section-title">Contact Me</h2>
+                <div class="title-decoration">──── ♡ ────</div>
+
+                <p class="description">
+                    Thank you for visiting my portfolio!
+                    Feel free to send me a message. I would love
+                    to connect and share ideas with you.
+                </p>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm">
+
+                <input type="text" id="name"
+                    placeholder="♡ Enter Your Name" required>
+
+                <input type="email" id="email"
+                    placeholder="♡ Enter Your Email" required>
+
+                <textarea id="message"
+                    placeholder="✧ Write Your Message Here..."
+                    rows="5" required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message ✧
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>SHEEN<span>✧</span></h3>
+        <p>Made with ♡ and a little fairy magic.</p>
+        <p>© 2026 Sheen Grace Galano. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
